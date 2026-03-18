@@ -1,0 +1,36 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.userprefs
+*.pidb
+*.vs
+.vs/
+*.cache
+*.csproj.user
+
+# Playwright
+playwright.config.js
+test-results/
+traces/
+screenshots/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+logs/
+*.log
+
+# NuGet
+packages/
+*.nupkg
+
+# Test results
+TestResults/
